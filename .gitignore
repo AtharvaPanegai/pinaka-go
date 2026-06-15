@@ -1,0 +1,23 @@
+# Binaries
+vendor/
+*.exe
+*.test
+*.out
+tmp/
+
+# Compiled example binaries
+pinaka-go
+examples/gin-example/gin-example
+examples/stdlib-example/stdlib-example 
+examples/*
+#Environment
+.env
+.env.local
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
