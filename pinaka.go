@@ -67,13 +67,14 @@ func safeCapture(v interface{}, opts capture.ErrorOptions) {
 }
 
 type pinakaPayload struct {
-	APIKey      string          `json:"apiKey"`
-	Service     string          `json:"service"`
-	Environment string          `json:"environment"`
-	Language    string          `json:"language"`
-	SDKVersion  string          `json:"sdkVersion"`
-	Error       errorBlock      `json:"error"`
-	Context     contextBlock    `json:"context"`
+	APIKey      string       `json:"apiKey"`
+	Service     string       `json:"service"`
+	RepoId      string       `json:"repoId,omitempty"`
+	Environment string       `json:"environment"`
+	Language    string       `json:"language"`
+	SDKVersion  string       `json:"sdkVersion"`
+	Error       errorBlock   `json:"error"`
+	Context     contextBlock `json:"context"`
 }
 
 type errorBlock struct {
@@ -110,6 +111,7 @@ func buildPayload(err capture.CapturedError, opts capture.ErrorOptions) pinakaPa
 	p := pinakaPayload{
 		APIKey:      cfg.APIKey,
 		Service:     cfg.Service,
+		RepoId:      cfg.RepoId,
 		Environment: cfg.Environment,
 		Language:    "go",
 		SDKVersion:  sdkVersion,
