@@ -9,6 +9,9 @@ import (
 type Config struct {
 	APIKey      string
 	Service     string
+	// RepoId from the Repositories page in your Garuda dashboard.
+	// When provided, repo resolution is exact — no name matching needed.
+	RepoId      string
 	Environment string
 	Release     string
 	MaxLogLines int
