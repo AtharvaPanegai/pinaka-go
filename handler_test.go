@@ -6,8 +6,8 @@ import (
 	"net/http/httptest"
 	"testing"
 
-	"github.com/atharvapanegai/pinaka-go/capture"
-	"github.com/atharvapanegai/pinaka-go/transport"
+	"github.com/pinaka-engineering/pinaka-go/capture"
+	"github.com/pinaka-engineering/pinaka-go/transport"
 )
 
 func initTestSDK(t *testing.T, srv *httptest.Server) {

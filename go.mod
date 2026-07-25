@@ -1,4 +1,4 @@
-module github.com/atharvapanegai/pinaka-go
+module github.com/pinaka-engineering/pinaka-go
 
 go 1.21
 

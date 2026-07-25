@@ -7,7 +7,7 @@ import (
 	"runtime/debug"
 	"time"
 
-	"github.com/atharvapanegai/pinaka-go/capture"
+	"github.com/pinaka-engineering/pinaka-go/capture"
 )
 
 type contextKey struct{}

@@ -7,8 +7,8 @@ import (
 	"os"
 	"time"
 
-	"github.com/atharvapanegai/pinaka-go/capture"
-	"github.com/atharvapanegai/pinaka-go/transport"
+	"github.com/pinaka-engineering/pinaka-go/capture"
+	"github.com/pinaka-engineering/pinaka-go/transport"
 )
 
 const sdkVersion = "0.1.0"

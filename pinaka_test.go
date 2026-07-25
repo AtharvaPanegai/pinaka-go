@@ -8,8 +8,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/atharvapanegai/pinaka-go/capture"
-	"github.com/atharvapanegai/pinaka-go/transport"
+	"github.com/pinaka-engineering/pinaka-go/capture"
+	"github.com/pinaka-engineering/pinaka-go/transport"
 )
 
 func newTestServer(t *testing.T) (*httptest.Server, *int32) {

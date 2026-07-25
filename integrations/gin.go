@@ -7,8 +7,8 @@ import (
 	"time"
 
 	"github.com/gin-gonic/gin"
-	pinaka "github.com/atharvapanegai/pinaka-go"
-	"github.com/atharvapanegai/pinaka-go/capture"
+	pinaka "github.com/pinaka-engineering/pinaka-go"
+	"github.com/pinaka-engineering/pinaka-go/capture"
 )
 
 // GinMiddleware returns a Gin middleware that automatically captures panics
